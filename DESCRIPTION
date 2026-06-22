@@ -1,0 +1,16 @@
+Package: NROptimization
+Type: Package
+Title: Newton Raphson Optimatization
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Wahyu", "Olivia",
+      email = "24611024@students.uii.ac.id",
+      role = c("aut", "cre")
+    )
+  )
+Description: Paket newton raphson ini digunakan untuk mencari optimasi newton raphson
+License: Statistika UII
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
